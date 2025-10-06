@@ -1,0 +1,11 @@
+# env / secrets
+.env
+.env.*
+# cache
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+# OS
+.DS_Store
+Thumbs.db
